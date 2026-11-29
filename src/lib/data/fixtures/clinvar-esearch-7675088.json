@@ -1,0 +1,34 @@
+{
+  "header": { "type": "esearch", "version": "0.3" },
+  "esearchresult": {
+    "count": "15",
+    "retmax": "15",
+    "retstart": "0",
+    "idlist": [
+      "4189264",
+      "2687680",
+      "2687679",
+      "1527986",
+      "1448445",
+      "1058186",
+      "634759",
+      "528272",
+      "376649",
+      "376573",
+      "376571",
+      "376570",
+      "245851",
+      "182963",
+      "12374"
+    ],
+    "translationset": [],
+    "translationstack": [
+      { "term": "17[chr]", "field": "chr", "count": "283410", "explode": "N" },
+      { "term": "000007675086[CHRPOS]", "field": "CHRPOS", "count": "0", "explode": "N" },
+      { "term": "000007675090[CHRPOS]", "field": "CHRPOS", "count": "0", "explode": "N" },
+      "RANGE",
+      "AND"
+    ],
+    "querytranslation": "17[chr] AND 000007675086[CHRPOS] : 000007675090[CHRPOS]"
+  }
+}

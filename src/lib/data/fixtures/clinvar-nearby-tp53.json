@@ -1,0 +1,1301 @@
+{
+  "header": { "type": "esummary", "version": "0.3" },
+  "result": {
+    "uids": [
+      "4880485",
+      "4279056",
+      "4189258",
+      "4082532",
+      "4056245",
+      "3972460",
+      "3893309",
+      "3634432",
+      "3602769",
+      "3460335",
+      "3460301",
+      "3328154"
+    ],
+    "4880485": {
+      "uid": "4880485",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV004880485",
+      "accession_version": "VCV004880485.2",
+      "title": "NM_000546.6(TP53):c.810T>G (p.Phe270Leu)",
+      "variation_set": [
+        {
+          "measure_id": "363474",
+          "variation_xrefs": [{ "db_source": "dbSNP", "db_id": "1057519987" }],
+          "variation_name": "NM_000546.6(TP53):c.810T>G (p.Phe270Leu)",
+          "cdna_change": "c.810T>G",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7673810",
+              "stop": "7673810",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7673810",
+              "display_stop": "7673810",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7577128",
+              "stop": "7577128",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7577128",
+              "display_stop": "7577128",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:7673809:A:C",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": ["SCV007657038", "SCV008104091"],
+        "rcv": ["RCV006742958", "RCV007096467"]
+      },
+      "germline_classification": {
+        "description": "Likely pathogenic",
+        "last_evaluated": "2026/07/14 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "145" },
+              { "db_source": "MedGen", "db_id": "C0677776" },
+              { "db_source": "MeSH", "db_id": "D061325" },
+              { "db_source": "MONDO", "db_id": "MONDO:0003582" }
+            ],
+            "trait_name": "Hereditary breast ovarian cancer syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "Likely oncogenic",
+        "last_evaluated": "2026/10/16 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "MedGen", "db_id": "C0027651" },
+              { "db_source": "MeSH", "db_id": "D009369" },
+              { "db_source": "MONDO", "db_id": "MONDO:0005070" },
+              { "db_source": "Human Phenotype Ontology", "db_id": "HP:0002664" },
+              { "db_source": "Human Phenotype Ontology", "db_id": "HP:0003008" },
+              { "db_source": "Human Phenotype Ontology", "db_id": "HP:0006741" }
+            ],
+            "trait_name": "Neoplasm"
+          }
+        ]
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007673810",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": ["missense variant"],
+      "protein_change": "F138L, F231L, F270L, F111L",
+      "fda_recognized_database": ""
+    },
+    "4279056": {
+      "uid": "4279056",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV004279056",
+      "accession_version": "VCV004279056.1",
+      "title": "NM_000546.6(TP53):c.391A>C (p.Asn131His)",
+      "variation_set": [
+        {
+          "measure_id": "4391604",
+          "variation_xrefs": [],
+          "variation_name": "NM_000546.6(TP53):c.391A>C (p.Asn131His)",
+          "cdna_change": "c.391A>C",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7675221",
+              "stop": "7675221",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7675221",
+              "display_stop": "7675221",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7578539",
+              "stop": "7578539",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7578539",
+              "display_stop": "7578539",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:7675220:T:G",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": { "scv": ["SCV006554497"], "rcv": ["RCV005862037"] },
+      "germline_classification": {
+        "description": "Likely pathogenic",
+        "last_evaluated": "2025/07/30 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "145" },
+              { "db_source": "MedGen", "db_id": "C2676676" },
+              { "db_source": "MONDO", "db_id": "MONDO:0011450" },
+              { "db_source": "OMIM", "db_id": "604370" }
+            ],
+            "trait_name": "Breast-ovarian cancer, familial, susceptibility to, 1"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007675221",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": [
+        "missense variant",
+        "5 prime UTR variant",
+        "non-coding transcript variant"
+      ],
+      "protein_change": "N131H, N92H",
+      "fda_recognized_database": ""
+    },
+    "4189258": {
+      "uid": "4189258",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV004189258",
+      "accession_version": "VCV004189258.1",
+      "title": "NM_000546.6(TP53):c.717C>A (p.Asn239Lys)",
+      "variation_set": [
+        {
+          "measure_id": "4304828",
+          "variation_xrefs": [],
+          "variation_name": "NM_000546.6(TP53):c.717C>A (p.Asn239Lys)",
+          "cdna_change": "c.717C>A",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7674246",
+              "stop": "7674246",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7674246",
+              "display_stop": "7674246",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7577564",
+              "stop": "7577564",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7577564",
+              "display_stop": "7577564",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:7674245:G:T",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": { "scv": ["SCV006451516"], "rcv": ["RCV005756712"] },
+      "germline_classification": {
+        "description": "Pathogenic",
+        "last_evaluated": "2025/09/05 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "140162" },
+              { "db_source": "MedGen", "db_id": "C0027672" },
+              { "db_source": "MeSH", "db_id": "D009386" },
+              { "db_source": "MONDO", "db_id": "MONDO:0015356" }
+            ],
+            "trait_name": "Hereditary cancer-predisposing syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007674246",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": ["missense variant", "non-coding transcript variant"],
+      "protein_change": "N80K, N200K, N107K, N239K",
+      "fda_recognized_database": ""
+    },
+    "4082532": {
+      "uid": "4082532",
+      "obj_type": "Indel",
+      "accession": "VCV004082532",
+      "accession_version": "VCV004082532.2",
+      "title": "NM_000546.6(TP53):c.771_772delinsAA (p.Glu258Lys)",
+      "variation_set": [
+        {
+          "measure_id": "4195218",
+          "variation_xrefs": [],
+          "variation_name": "NM_000546.6(TP53):c.771_772delinsAA (p.Glu258Lys)",
+          "cdna_change": "c.771_772delinsAA",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7674191",
+              "stop": "7674192",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7674191",
+              "display_stop": "7674192",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7577509",
+              "stop": "7577510",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7577509",
+              "display_stop": "7577510",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "Indel",
+          "canonical_spdi": "NC_000017.11:7674190:CC:TT",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": { "scv": ["SCV006325615"], "rcv": ["RCV005638996"] },
+      "germline_classification": {
+        "description": "Likely pathogenic",
+        "last_evaluated": "2024/05/21 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [{ "db_source": "MedGen", "db_id": "C3661900" }],
+            "trait_name": "not provided"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007674191",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": ["missense variant", "non-coding transcript variant"],
+      "protein_change": "E126K, E219K, E258K, E99K",
+      "fda_recognized_database": ""
+    },
+    "4056245": {
+      "uid": "4056245",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV004056245",
+      "accession_version": "VCV004056245.1",
+      "title": "NM_000546.6(TP53):c.370T>C (p.Cys124Arg)",
+      "variation_set": [
+        {
+          "measure_id": "4170183",
+          "variation_xrefs": [],
+          "variation_name": "NM_000546.6(TP53):c.370T>C (p.Cys124Arg)",
+          "cdna_change": "c.370T>C",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7675999",
+              "stop": "7675999",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7675999",
+              "display_stop": "7675999",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7579317",
+              "stop": "7579317",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7579317",
+              "display_stop": "7579317",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:7675998:A:G",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": { "scv": ["SCV006277400"], "rcv": ["RCV005600511"] },
+      "germline_classification": {
+        "description": "Likely pathogenic",
+        "last_evaluated": "2024/02/29 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "524" },
+              { "db_source": "MedGen", "db_id": "C0085390" },
+              { "db_source": "MONDO", "db_id": "MONDO:0018875" },
+              { "db_source": "OMIM", "db_id": "PS151623" }
+            ],
+            "trait_name": "Li-Fraumeni syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007675999",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": ["missense variant", "non-coding transcript variant"],
+      "protein_change": "C124R, C85R",
+      "fda_recognized_database": ""
+    },
+    "3972460": {
+      "uid": "3972460",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV003972460",
+      "accession_version": "VCV003972460.1",
+      "title": "NM_000546.6(TP53):c.718A>T (p.Ser240Cys)",
+      "variation_set": [
+        {
+          "measure_id": "4089472",
+          "variation_xrefs": [],
+          "variation_name": "NM_000546.6(TP53):c.718A>T (p.Ser240Cys)",
+          "cdna_change": "c.718A>T",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7674245",
+              "stop": "7674245",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7674245",
+              "display_stop": "7674245",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7577563",
+              "stop": "7577563",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7577563",
+              "display_stop": "7577563",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:7674244:T:A",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": { "scv": ["SCV006182473"], "rcv": ["RCV005506935"] },
+      "germline_classification": {
+        "description": "Likely pathogenic",
+        "last_evaluated": "2025/06/10 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "140162" },
+              { "db_source": "MedGen", "db_id": "C0027672" },
+              { "db_source": "MeSH", "db_id": "D009386" },
+              { "db_source": "MONDO", "db_id": "MONDO:0015356" }
+            ],
+            "trait_name": "Hereditary cancer-predisposing syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007674245",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": ["missense variant", "non-coding transcript variant"],
+      "protein_change": "S108C, S201C, S240C, S81C",
+      "fda_recognized_database": ""
+    },
+    "3893309": {
+      "uid": "3893309",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV003893309",
+      "accession_version": "VCV003893309.1",
+      "title": "NM_000546.6(TP53):c.404G>C (p.Cys135Ser)",
+      "variation_set": [
+        {
+          "measure_id": "4009190",
+          "variation_xrefs": [],
+          "variation_name": "NM_000546.6(TP53):c.404G>C (p.Cys135Ser)",
+          "cdna_change": "c.404G>C",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7675208",
+              "stop": "7675208",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7675208",
+              "display_stop": "7675208",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7578526",
+              "stop": "7578526",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7578526",
+              "display_stop": "7578526",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:7675207:C:G",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": { "scv": ["SCV006060065"], "rcv": ["RCV005402362"] },
+      "germline_classification": {
+        "description": "Likely pathogenic",
+        "last_evaluated": "2024/10/23 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [{ "db_source": "MedGen", "db_id": "C3661900" }],
+            "trait_name": "not provided"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007675208",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": [
+        "missense variant",
+        "5 prime UTR variant",
+        "non-coding transcript variant"
+      ],
+      "protein_change": "C135S, C3S, C96S",
+      "fda_recognized_database": ""
+    },
+    "3634432": {
+      "uid": "3634432",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV003634432",
+      "accession_version": "VCV003634432.2",
+      "title": "NM_000546.6(TP53):c.337T>C (p.Phe113Leu)",
+      "variation_set": [
+        {
+          "measure_id": "3763655",
+          "variation_xrefs": [],
+          "variation_name": "NM_000546.6(TP53):c.337T>C (p.Phe113Leu)",
+          "cdna_change": "c.337T>C",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7676032",
+              "stop": "7676032",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7676032",
+              "display_stop": "7676032",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7579350",
+              "stop": "7579350",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7579350",
+              "display_stop": "7579350",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:7676031:A:G",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": { "scv": ["SCV005733525"], "rcv": ["RCV005109055"] },
+      "germline_classification": {
+        "description": "Pathogenic",
+        "last_evaluated": "2024/08/20 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "524" },
+              { "db_source": "MedGen", "db_id": "C0085390" },
+              { "db_source": "MONDO", "db_id": "MONDO:0018875" },
+              { "db_source": "OMIM", "db_id": "PS151623" }
+            ],
+            "trait_name": "Li-Fraumeni syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007676032",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": ["missense variant", "non-coding transcript variant"],
+      "protein_change": "F113L, F74L",
+      "fda_recognized_database": ""
+    },
+    "3602769": {
+      "uid": "3602769",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV003602769",
+      "accession_version": "VCV003602769.3",
+      "title": "NM_000546.6(TP53):c.440T>G (p.Val147Gly)",
+      "variation_set": [
+        {
+          "measure_id": "3735483",
+          "variation_xrefs": [],
+          "variation_name": "NM_000546.6(TP53):c.440T>G (p.Val147Gly)",
+          "cdna_change": "c.440T>G",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7675172",
+              "stop": "7675172",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7675172",
+              "display_stop": "7675172",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7578490",
+              "stop": "7578490",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7578490",
+              "display_stop": "7578490",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:7675171:A:C",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": ["SCV005689586", "SCV007148915"],
+        "rcv": ["RCV005055475", "RCV006292574"]
+      },
+      "germline_classification": {
+        "description": "Pathogenic/Likely pathogenic",
+        "last_evaluated": "2025/10/07 00:00",
+        "review_status": "criteria provided, multiple submitters, no conflicts",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "140162" },
+              { "db_source": "MedGen", "db_id": "C0027672" },
+              { "db_source": "MeSH", "db_id": "D009386" },
+              { "db_source": "MONDO", "db_id": "MONDO:0015356" }
+            ],
+            "trait_name": "Hereditary cancer-predisposing syndrome"
+          },
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "524" },
+              { "db_source": "MedGen", "db_id": "C0085390" },
+              { "db_source": "MONDO", "db_id": "MONDO:0018875" },
+              { "db_source": "OMIM", "db_id": "PS151623" }
+            ],
+            "trait_name": "Li-Fraumeni syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007675172",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": [
+        "missense variant",
+        "non-coding transcript variant",
+        "5 prime UTR variant"
+      ],
+      "protein_change": "V108G, V147G, V15G",
+      "fda_recognized_database": ""
+    },
+    "3460335": {
+      "uid": "3460335",
+      "obj_type": "Indel",
+      "accession": "VCV003460335",
+      "accession_version": "VCV003460335.4",
+      "title": "NM_000546.6(TP53):c.637_639delinsTGG (p.Arg213Trp)",
+      "variation_set": [
+        {
+          "measure_id": "3611146",
+          "variation_xrefs": [],
+          "variation_name": "NM_000546.6(TP53):c.637_639delinsTGG (p.Arg213Trp)",
+          "cdna_change": "c.637_639delinsTGG",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7674892",
+              "stop": "7674894",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7674892",
+              "display_stop": "7674894",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7578210",
+              "stop": "7578212",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7578210",
+              "display_stop": "7578212",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "Indel",
+          "canonical_spdi": "NC_000017.11:7674891:TCG:CCA",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": ["SCV005522146", "SCV007375410", "SCV008131615"],
+        "rcv": ["RCV006484193", "RCV004949445", "RCV007122103"]
+      },
+      "germline_classification": {
+        "description": "Pathogenic/Likely pathogenic",
+        "last_evaluated": "2025/11/20 00:00",
+        "review_status": "criteria provided, multiple submitters, no conflicts",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "140162" },
+              { "db_source": "MedGen", "db_id": "C0027672" },
+              { "db_source": "MeSH", "db_id": "D009386" },
+              { "db_source": "MONDO", "db_id": "MONDO:0015356" }
+            ],
+            "trait_name": "Hereditary cancer-predisposing syndrome"
+          },
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "524" },
+              { "db_source": "MedGen", "db_id": "C0085390" },
+              { "db_source": "MONDO", "db_id": "MONDO:0018875" },
+              { "db_source": "OMIM", "db_id": "PS151623" }
+            ],
+            "trait_name": "Li-Fraumeni syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "Uncertain significance",
+        "last_evaluated": "2026/10/26 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "519" },
+              { "db_source": "MedGen", "db_id": "C0023467" },
+              { "db_source": "MeSH", "db_id": "D015470" },
+              { "db_source": "MONDO", "db_id": "MONDO:0018874" },
+              { "db_source": "OMIM", "db_id": "601626" },
+              { "db_source": "Human Phenotype Ontology", "db_id": "HP:0004808" },
+              { "db_source": "Human Phenotype Ontology", "db_id": "HP:0001914" },
+              { "db_source": "Human Phenotype Ontology", "db_id": "HP:0004843" },
+              { "db_source": "Human Phenotype Ontology", "db_id": "HP:0005516" },
+              { "db_source": "Human Phenotype Ontology", "db_id": "HP:0006724" },
+              { "db_source": "Human Phenotype Ontology", "db_id": "HP:0006728" }
+            ],
+            "trait_name": "Acute myeloid leukemia"
+          }
+        ]
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007674892",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": ["missense variant"],
+      "protein_change": "R174W, R54W, R81W, R213W",
+      "fda_recognized_database": ""
+    },
+    "3460301": {
+      "uid": "3460301",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV003460301",
+      "accession_version": "VCV003460301.3",
+      "title": "NM_000546.6(TP53):c.577C>A (p.His193Asn)",
+      "variation_set": [
+        {
+          "measure_id": "363493",
+          "variation_xrefs": [{ "db_source": "dbSNP", "db_id": "876658468" }],
+          "variation_name": "NM_000546.6(TP53):c.577C>A (p.His193Asn)",
+          "cdna_change": "c.577C>A",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7674954",
+              "stop": "7674954",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7674954",
+              "display_stop": "7674954",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7578272",
+              "stop": "7578272",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7578272",
+              "display_stop": "7578272",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:7674953:G:T",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": ["SCV005522086", "SCV005732498"],
+        "rcv": ["RCV004949418", "RCV005109943"]
+      },
+      "germline_classification": {
+        "description": "Pathogenic/Likely pathogenic",
+        "last_evaluated": "2024/07/08 00:00",
+        "review_status": "criteria provided, multiple submitters, no conflicts",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "524" },
+              { "db_source": "MedGen", "db_id": "C0085390" },
+              { "db_source": "MONDO", "db_id": "MONDO:0018875" },
+              { "db_source": "OMIM", "db_id": "PS151623" }
+            ],
+            "trait_name": "Li-Fraumeni syndrome"
+          },
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "140162" },
+              { "db_source": "MedGen", "db_id": "C0027672" },
+              { "db_source": "MeSH", "db_id": "D009386" },
+              { "db_source": "MONDO", "db_id": "MONDO:0015356" }
+            ],
+            "trait_name": "Hereditary cancer-predisposing syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007674954",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": ["missense variant"],
+      "protein_change": "H154N, H193N, H61N, H34N",
+      "fda_recognized_database": ""
+    },
+    "3328154": {
+      "uid": "3328154",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV003328154",
+      "accession_version": "VCV003328154.2",
+      "title": "NM_000546.6(TP53):c.503A>C (p.His168Pro)",
+      "variation_set": [
+        {
+          "measure_id": "3486867",
+          "variation_xrefs": [],
+          "variation_name": "NM_000546.6(TP53):c.503A>C (p.His168Pro)",
+          "cdna_change": "c.503A>C",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7675109",
+              "stop": "7675109",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7675109",
+              "display_stop": "7675109",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17p13.1",
+              "start": "7578427",
+              "stop": "7578427",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "7578427",
+              "display_stop": "7578427",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:7675108:T:G",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": ["SCV005177916", "SCV007105448"],
+        "rcv": ["RCV004677189", "RCV006254409"]
+      },
+      "germline_classification": {
+        "description": "Likely pathogenic",
+        "last_evaluated": "2024/06/14 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "140162" },
+              { "db_source": "MedGen", "db_id": "C0027672" },
+              { "db_source": "MeSH", "db_id": "D009386" },
+              { "db_source": "MONDO", "db_id": "MONDO:0015356" }
+            ],
+            "trait_name": "Hereditary cancer-predisposing syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "Tier I - Strong",
+        "last_evaluated": "2023/09/08 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              { "db_source": "Orphanet", "db_id": "656417" },
+              { "db_source": "MedGen", "db_id": "C5575350" },
+              { "db_source": "MONDO", "db_id": "MONDO:0958119" }
+            ],
+            "trait_name": "Embryonal tumor with multilayered rosettes"
+          }
+        ]
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "TP53",
+      "chr_sort": "17",
+      "location_sort": "00000000000007675109",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [{ "symbol": "TP53", "geneid": "7157", "strand": "-", "source": "submitted" }],
+      "molecular_consequence_list": ["missense variant", "non-coding transcript variant"],
+      "protein_change": "H129P, H36P, H168P, H9P",
+      "fda_recognized_database": ""
+    }
+  }
+}

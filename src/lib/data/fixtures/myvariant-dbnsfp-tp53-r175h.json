@@ -1,0 +1,73 @@
+{
+  "took": 6,
+  "total": 1,
+  "max_score": 23.385376,
+  "hits": [
+    {
+      "_id": "chr17:g.7675088C>T",
+      "_score": 23.385376,
+      "dbnsfp": {
+        "_license": "http://bit.ly/2VLnQBz",
+        "aa": {
+          "alt": "H",
+          "pos": [
+            175, 175, 43, 43, 43, 16, 16, 16, 136, 175, 136, 175, 175, 175, 136, 136, 175, 136, 164,
+            43, 82
+          ],
+          "ref": "R"
+        },
+        "alt": "T",
+        "chrom": "17",
+        "genename": [
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53",
+          "TP53"
+        ],
+        "hg38": { "end": 7675088, "start": 7675088 },
+        "ref": "C",
+        "uniprot": [
+          { "acc": "E7EQX7", "entry": "E7EQX7_HUMAN" },
+          { "acc": "J3KP33", "entry": "J3KP33_HUMAN" },
+          { "acc": "P04637-9", "entry": "P53_HUMAN" },
+          { "acc": "P04637-8", "entry": "P53_HUMAN" },
+          { "acc": "P04637-7", "entry": "P53_HUMAN" },
+          { "acc": "A0A087X1Q1", "entry": "A0A087X1Q1_HUMAN" },
+          { "acc": "A0A087WXZ1", "entry": "A0A087WXZ1_HUMAN" },
+          { "acc": "A0A087WT22", "entry": "A0A087WT22_HUMAN" },
+          { "acc": "P04637-4", "entry": "P53_HUMAN" },
+          { "acc": "P04637", "entry": "P53_HUMAN" },
+          { "acc": "P04637-4", "entry": "P53_HUMAN" },
+          { "acc": "P04637-2", "entry": "P53_HUMAN" },
+          { "acc": "P04637-3", "entry": "P53_HUMAN" },
+          { "acc": "P04637-2", "entry": "P53_HUMAN" },
+          { "acc": "P04637-5", "entry": "P53_HUMAN" },
+          { "acc": "P04637-6", "entry": "P53_HUMAN" },
+          { "acc": "P04637", "entry": "P53_HUMAN" },
+          { "acc": "P04637-4", "entry": "P53_HUMAN" },
+          { "acc": "A0A087WZU8", "entry": "A0A087WZU8_HUMAN" },
+          { "acc": "E7ESS1", "entry": "E7ESS1_HUMAN" },
+          { "acc": "E9PFT5", "entry": "E9PFT5_HUMAN" }
+        ]
+      },
+      "dbsnp": { "_license": "http://bit.ly/2AqoLOc", "rsid": "rs28934578" }
+    }
+  ]
+}

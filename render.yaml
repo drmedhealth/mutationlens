@@ -1,0 +1,86 @@
+# Render Blueprint: deploys MutationLens as a Static Site.
+# https://render.com/docs/blueprint-spec
+#
+# MutationLens is a static export (Next.js `output: "export"` -> ./out). Each page is emitted as
+# <route>.html; the rewrites below serve them at clean URLs. Next.js also emits 404.html, which
+# Render serves for unknown paths. All variant data is fetched by the browser from public APIs.
+services:
+  - type: web
+    name: mutationlens
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./out
+    pullRequestPreviewsEnabled: true
+    domains:
+      - mutationlens.com
+      - www.mutationlens.com
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Public URL for canonical/OpenGraph/sitemap links. Production builds never use localhost.
+      - key: NEXT_PUBLIC_SITE_URL
+        value: https://mutationlens.com
+    routes:
+      - type: rewrite
+        source: /explore
+        destination: /explore.html
+      - type: rewrite
+        source: /methods
+        destination: /methods.html
+      - type: rewrite
+        source: /settings
+        destination: /settings.html
+      - type: rewrite
+        source: /privacy
+        destination: /privacy.html
+      - type: rewrite
+        source: /terms
+        destination: /terms.html
+      - type: rewrite
+        source: /support
+        destination: /support.html
+    headers:
+      # Security headers -----------------------------------------------------------------
+      - path: /*
+        name: Content-Security-Policy
+        # connect-src lists every public data API the browser reads (Ensembl, UniProt,
+        # AlphaFold DB, NCBI E-utilities, gnomAD, MyVariant.info) and every AI provider it can
+        # call directly with the user's own key, plus a local Ollama. A unit test checks the data
+        # origins against src/lib/data/sources.ts. Keep in sync with SECURITY.md and /privacy.
+        value: >-
+          default-src 'self';
+          script-src 'self' 'unsafe-inline';
+          style-src 'self' 'unsafe-inline';
+          img-src 'self' data: blob:;
+          font-src 'self';
+          connect-src 'self' https://rest.ensembl.org https://rest.uniprot.org https://alphafold.ebi.ac.uk https://eutils.ncbi.nlm.nih.gov https://gnomad.broadinstitute.org https://myvariant.info https://api.anthropic.com https://api.openai.com https://generativelanguage.googleapis.com https://openrouter.ai http://localhost:11434 http://127.0.0.1:11434;
+          worker-src 'self' blob:;
+          object-src 'none';
+          base-uri 'self';
+          form-action 'self';
+          frame-ancestors 'none'
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+      - path: /*
+        name: Strict-Transport-Security
+        value: max-age=63072000; includeSubDomains
+      - path: /*
+        name: Cross-Origin-Opener-Policy
+        value: same-origin
+      # Caching ---------------------------------------------------------------------------
+      - path: /_next/static/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /manifest.webmanifest
+        name: Content-Type
+        value: application/manifest+json

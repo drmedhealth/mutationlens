@@ -1,0 +1,54 @@
+{
+  "_id": "chr17:g.7675088C>T",
+  "_version": 2,
+  "clinvar": {
+    "_license": "http://bit.ly/2SQdcI0",
+    "rcv": [
+      {
+        "clinical_significance": "Pathogenic",
+        "review_status": "criteria provided, multiple submitters, no conflicts"
+      },
+      {
+        "clinical_significance": "Pathogenic",
+        "review_status": "criteria provided, multiple submitters, no conflicts"
+      },
+      { "clinical_significance": "Pathogenic", "review_status": "reviewed by expert panel" },
+      {
+        "clinical_significance": "Pathogenic",
+        "review_status": "criteria provided, multiple submitters, no conflicts"
+      },
+      { "clinical_significance": "Pathogenic", "review_status": "no assertion criteria provided" },
+      {
+        "clinical_significance": "Likely pathogenic",
+        "review_status": "no assertion criteria provided"
+      },
+      { "clinical_significance": "Pathogenic", "review_status": "no assertion criteria provided" },
+      {
+        "clinical_significance": "Pathogenic",
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "clinical_significance": "Pathogenic",
+        "review_status": "criteria provided, single submitter"
+      },
+      { "clinical_significance": "Pathogenic", "review_status": "no assertion criteria provided" },
+      {
+        "clinical_significance": "Pathogenic",
+        "review_status": "criteria provided, single submitter"
+      },
+      { "clinical_significance": "Pathogenic", "review_status": "no assertion criteria provided" },
+      {
+        "clinical_significance": "Pathogenic",
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "clinical_significance": "Pathogenic",
+        "review_status": "criteria provided, single submitter"
+      }
+    ],
+    "variant_id": 12374
+  },
+  "dbsnp": { "_license": "http://bit.ly/2AqoLOc", "rsid": "rs28934578" },
+  "gnomad_exome": { "_license": "http://bit.ly/2I1cl1I", "af": { "af": 3.97969e-6 } },
+  "gnomad_genome": { "_license": "http://bit.ly/2I1cl1I", "af": { "af": 6.57013e-6 } }
+}

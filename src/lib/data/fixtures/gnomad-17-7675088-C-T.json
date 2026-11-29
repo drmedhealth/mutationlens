@@ -1,0 +1,10 @@
+{
+  "data": {
+    "variant": {
+      "variant_id": "17-7675088-C-T",
+      "rsids": ["rs28934578"],
+      "exome": { "ac": 6, "an": 1461858, "af": 0.000004104365813916263, "homozygote_count": 0 },
+      "genome": { "ac": 1, "an": 152204, "af": 0.000006570129562954982, "homozygote_count": 0 }
+    }
+  }
+}
